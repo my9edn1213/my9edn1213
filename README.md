@@ -1,16 +1,18 @@
-## Hi there 👋
+# 2JoLab
 
-<!--
-**my9edn1213/my9edn1213** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Japanese embedded engineer in Kanazawa (C/C++, automotive ECU, industrial HMI), learning AI-driven development.
 
-Here are some ideas to get you started:
+I build small tools I actually use. Current project:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[2JoLab RUN](https://my9edn1213.github.io/2jolab-run/)** — a PWA for TOEIC listening practice while running, built with Grok Bot and Grok Build ([repo](https://github.com/my9edn1213/2jolab-run)).
+
+- Spec-driven development with GitHub Spec Kit
+- Voice A/B/C answering via the Web Speech API
+- X: [@2jolab](https://x.com/2jolab)
+
+
+
+
+
+
+
